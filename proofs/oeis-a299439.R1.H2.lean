@@ -1,4 +1,5 @@
-import OMAReductions.R_oeis_a299439_R1
+
+-- re-trigger check-proofimport OMAReductions.R_oeis_a299439_R1
 import Mathlib
 
 -- Step oeis-a299439.R1.H2 -- DISPROOF
